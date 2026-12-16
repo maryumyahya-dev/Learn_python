@@ -1,7 +1,5 @@
 # 1. Employee Profile + Data Types
 
-# Q1: Employee Profile
-
 name = "Ali"
 age = 40
 monthly_salary = 50000
